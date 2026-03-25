@@ -1,0 +1,9 @@
+{
+  "connections": [
+    {
+      "name": "Sample SQLite",
+      "type": "sqlite",
+      "database": "./data/sample.db"
+    }
+  ]
+}
